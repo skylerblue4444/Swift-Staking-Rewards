@@ -1,0 +1,1 @@
+# Swift-Staking-Rewards\n\n## Overview\nEnterprise-grade staking rewards implementation in Swift.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Swift-Staking-Rewards.git\ncd Swift-Staking-Rewards\n# Build instructions depend on the language\n```\n

@@ -1,0 +1,1 @@
+// swift-tools-version: 5.9\nimport PackageDescription\n\nlet package = Package(\n    name: "Swift-Staking-Rewards",\n    targets: [.executableTarget(name: "Swift-Staking-Rewards", path: "Sources")]\n)\n

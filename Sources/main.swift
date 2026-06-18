@@ -1,0 +1,1 @@
+print("Starting Swift-Staking-Rewards service...")\n
